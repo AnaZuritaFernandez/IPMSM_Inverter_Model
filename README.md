@@ -30,4 +30,5 @@ Developed for the first electric powertrain of MAD Formula Team (Formula Student
 - Voltage, current, power and speed monitoring
 - Logged data for controller verification before vehicle integration
 
-<img width="800" alt="MATLAB Simulink IPMSM inverter model architecture" src="TU_LINK_DE_IMAGEN" />
+<img width="800" alt="MATLAB Simulink IPMSM inverter model architecture" src=<img width="800" height="449" alt="1758991130444" src="https://github.com/user-attachments/assets/a7f88e06-739b-44e5-8c9f-baa4fb9fa7fa" />
+ />
